@@ -1,4 +1,4 @@
-<img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=2E9FFF&lines=👋 Hi, I'm Divyesh Kapadiya;Embedded+Engineer;Linux+Kernel+Developer;Device+Driver+Developer"/></p>
+# 👋 Hi, I'm Divyesh Kapadiya
 
 <img align="right" width="320" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg"/>
 
